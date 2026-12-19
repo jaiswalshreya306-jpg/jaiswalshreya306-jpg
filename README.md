@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Shreya Jaiswal
 
-<h3 align="center">Full Stack Developer | B.Tech CSE Student</h3>
+<h3 align="center">Full Stack Developer | B.Tech CSE STUDENT</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Frontend+%26+Backend+Enthusiast;Exploring+AI%2FML;Building+Projects+and+Learning+Every+Day" alt="Typing SVG" />
