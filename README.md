@@ -1,5 +1,4 @@
 # 👋 Hi, I'm Shreya Jaiswal
-
 <h3 align="center">Full Stack Developer | B.Tech Cse Student</h3>
 
 <p align="center">
